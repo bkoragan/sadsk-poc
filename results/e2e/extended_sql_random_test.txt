@@ -1,0 +1,1 @@
+Extended SQL profile, random statements on PostgreSQL: distinct 20000, accepted 5520, executed 5376, with an effect 1942, outside the record 0

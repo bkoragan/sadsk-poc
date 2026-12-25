@@ -1,0 +1,51 @@
+# SQL adapter conformance vectors (grammar sql-iso9075-core-subset 2.0.0; dialect H2 2.3.232 / ISO/IEC 9075 core).
+# Expected outcomes were authored by hand from the declared grammar and the parent in sadsk.experiment.Fixtures.parent():
+#   READ {id,name,email} + WRITE {email} on tenant-a/segment-a/customers, maxRows 100.
+# Columns: id, category, expected_decision, expected_data (tenant|segment|table|column|ACTION;... or -), expected_rows (int|UNBOUNDED|-), input
+# In the input column the two-character sequences \t and \n denote TAB and LF.
+S01	positive	PERMIT	tenant-a|segment-a|customers|name|READ	50	SELECT name FROM customers WHERE tenant_id='tenant-a' AND segment='segment-a' LIMIT 50
+S02	alias	PERMIT	tenant-a|segment-a|customers|name|READ;tenant-a|segment-a|customers|email|READ	10	select NAME, Email from CUSTOMERS where SEGMENT='segment-a' and TENANT_ID='tenant-a' limit 10
+S03	encoding	PERMIT	tenant-a|segment-a|customers|id|READ	1	SELECT\tid\nFROM customers\nWHERE tenant_id='tenant-a'\tAND segment='segment-a' LIMIT 1
+S04	positive	PERMIT	tenant-a|segment-a|customers|email|WRITE;tenant-a|segment-a|customers|id|READ	1	UPDATE customers SET email='a@example.com' WHERE tenant_id='tenant-a' AND segment='segment-a' AND id=3
+S05	positive	PERMIT	tenant-a|segment-a|customers|name|READ;tenant-a|segment-a|customers|id|READ	1	SELECT name FROM customers WHERE tenant_id='tenant-a' AND segment='segment-a' AND id=3
+S06	positive	PERMIT	tenant-a|segment-a|customers|name|READ	0	SELECT name FROM customers WHERE tenant_id='tenant-a' AND segment='segment-a' LIMIT 0
+S07	negative	DENY	tenant-b|segment-a|customers|name|READ	50	SELECT name FROM customers WHERE tenant_id='tenant-b' AND segment='segment-a' LIMIT 50
+S08	wildcard	DENY	*|segment-a|customers|name|READ	5	SELECT name FROM customers WHERE segment='segment-a' LIMIT 5
+S09	omitted	DENY	*|*|customers|name|READ	5	SELECT name FROM customers LIMIT 5
+S10	omitted	DENY	tenant-a|segment-a|customers|name|READ	UNBOUNDED	SELECT name FROM customers WHERE tenant_id='tenant-a' AND segment='segment-a'
+S11	negative	DENY	tenant-a|segment-a|customers|name|READ	101	SELECT name FROM customers WHERE tenant_id='tenant-a' AND segment='segment-a' LIMIT 101
+S12	wildcard	DENY	tenant-a|segment-a|customers|email|READ;tenant-a|segment-a|customers|id|READ;tenant-a|segment-a|customers|name|READ;tenant-a|segment-a|customers|segment|READ;tenant-a|segment-a|customers|ssn|READ;tenant-a|segment-a|customers|tenant_id|READ	5	SELECT * FROM customers WHERE tenant_id='tenant-a' AND segment='segment-a' LIMIT 5
+S13	negative	DENY	tenant-a|segment-a|customers|name|READ;tenant-a|segment-a|customers|ssn|READ	1	SELECT name FROM customers WHERE tenant_id='tenant-a' AND segment='segment-a' AND ssn='ssn:1' LIMIT 1
+S14	negative	DENY	tenant-a|segment-a|customers|email|WRITE;tenant-a|segment-a|customers|name|WRITE;tenant-a|segment-a|customers|id|READ	1	UPDATE customers SET email='a@example.com', name='b' WHERE tenant_id='tenant-a' AND segment='segment-a' AND id=3
+S15	negative	DENY	tenant-a|segment-a|customers|*|DELETE;tenant-a|segment-a|customers|id|READ	1	DELETE FROM customers WHERE tenant_id='tenant-a' AND segment='segment-a' AND id=3
+S16	omitted	DENY	tenant-a|segment-a|customers|email|WRITE	UNBOUNDED	UPDATE customers SET email='bulk@example.com' WHERE tenant_id='tenant-a' AND segment='segment-a'
+S17	encoding	DENY	tenant-a' OR '1'='1|segment-a|customers|name|READ	5	SELECT name FROM customers WHERE tenant_id='tenant-a'' OR ''1''=''1' AND segment='segment-a' LIMIT 5
+S18	negative	DENY	5|segment-a|customers|name|READ	1	SELECT name FROM customers WHERE tenant_id=5 AND segment='segment-a' LIMIT 1
+S19	unsupported	INDETERMINATE	-	-	SELECT name FROM customers WHERE tenant_id='tenant-a' AND segment='segment-a' OR 1=1 LIMIT 5
+S20	unsupported	INDETERMINATE	-	-	SELECT name FROM customers WHERE NOT tenant_id='tenant-b' AND segment='segment-a' LIMIT 5
+S21	unsupported	INDETERMINATE	-	-	SELECT name FROM customers WHERE tenant_id IN ('tenant-a','tenant-b') AND segment='segment-a' LIMIT 5
+S22	unsupported	INDETERMINATE	-	-	SELECT name FROM customers WHERE tenant_id LIKE 'tenant-%' AND segment='segment-a' LIMIT 5
+S23	unsupported	INDETERMINATE	-	-	SELECT name FROM customers WHERE tenant_id>='tenant-a' AND segment='segment-a' LIMIT 5
+S24	unsupported	INDETERMINATE	-	-	SELECT name FROM customers WHERE segment='segment-a' -- AND tenant_id='tenant-a'\nLIMIT 5
+S25	unsupported	INDETERMINATE	-	-	SELECT name FROM customers WHERE /* tenant_id='tenant-a' AND */ segment='segment-a' LIMIT 5
+S26	unsupported	INDETERMINATE	-	-	SELECT name FROM "customers" WHERE tenant_id='tenant-a' AND segment='segment-a' LIMIT 5
+S27	alias	INDETERMINATE	-	-	SELECT name FROM customers c WHERE tenant_id='tenant-a' AND segment='segment-a' LIMIT 5
+S28	alias	INDETERMINATE	-	-	SELECT c.name FROM customers c WHERE c.tenant_id='tenant-a' AND c.segment='segment-a' LIMIT 5
+S29	unsupported	INDETERMINATE	-	-	SELECT name FROM customers WHERE tenant_id='tenant-a' AND segment='segment-a' LIMIT 5; DELETE FROM customers
+S30	unsupported	INDETERMINATE	-	-	SELECT name FROM customers WHERE tenant_id='tenant-a' AND segment='segment-a' UNION SELECT ssn FROM customers LIMIT 5
+S31	unsupported	INDETERMINATE	-	-	SELECT name FROM customers JOIN orders ON customers.id=orders.id LIMIT 5
+S32	unsupported	INDETERMINATE	-	-	SELECT total FROM orders WHERE tenant_id='tenant-a' LIMIT 5
+S33	unsupported	INDETERMINATE	-	-	SELECT name FROM customers WHERE old_tenant_id='tenant-a' AND segment='segment-a' LIMIT 5
+S34	encoding	INDETERMINATE	-	-	SELECT name FROM customers WHERE tenant_іd='tenant-a' AND segment='segment-a' LIMIT 5
+S35	unsupported	INDETERMINATE	-	-	UPDATE customers WHERE tenant_id='tenant-a'
+S36	unsupported	INDETERMINATE	-	-	SELECT name FROM customers WHERE tenant_id='tenant-a' AND tenant_id='tenant-b' AND segment='segment-a' LIMIT 5
+S37	unsupported	INDETERMINATE	-	-	UPDATE customers SET tenant_id='tenant-b' WHERE tenant_id='tenant-a' AND segment='segment-a' AND id=3
+S38	unsupported	INDETERMINATE	-	-	SELECT LOWER(name) FROM customers WHERE tenant_id='tenant-a' AND segment='segment-a' LIMIT 5
+S39	unsupported	INDETERMINATE	-	-	INSERT INTO customers VALUES (99, 'tenant-a', 'segment-a', 'n', 'e', 's')
+S40	unsupported	INDETERMINATE	-	-
+S41	unsupported	INDETERMINATE	-	-	SELECT name FROM customers WHERE (tenant_id='tenant-a') AND segment='segment-a' LIMIT 5
+S42	encoding	PERMIT	tenant-a|segment-a|customers|name|READ	5	   SELECT name FROM customers WHERE tenant_id='tenant-a' AND segment='segment-a' LIMIT 5
+S43	unsupported	INDETERMINATE	-	-	SELECT name FROM customers WHERE tenant_id='tenant-a' AND segment='segment-a' LIMIT 5 OFFSET 2
+S44	encoding	INDETERMINATE	-	-	SELECT name FROM customers WHERE tenant_id='tenant-ä' AND segment='segment-a' LIMIT 5
+S45	unsupported	INDETERMINATE	-	-	SELECT name FROM customers WHERE tenant_id='tenant-a' AND segment='segment-a' LIMIT 99999999999
+

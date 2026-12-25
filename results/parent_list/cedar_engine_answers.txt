@@ -1,0 +1,182 @@
+agent-a|tenant-b|segment-b|id|read
+agent-c|tenant-c|segment-b|id|read
+agent-b|tenant-c|segment-a|name|read
+agent-b|tenant-b|segment-a|email|read
+agent-b|tenant-c|segment-a|id|read
+agent-a|tenant-c|segment-a|email|read agent-a|tenant-c|segment-a|email|write agent-a|tenant-c|segment-b|email|read agent-a|tenant-c|segment-b|email|write
+agent-c|tenant-c|segment-b|name|read
+agent-c|tenant-b|segment-a|email|read agent-c|tenant-b|segment-a|email|write agent-c|tenant-b|segment-b|email|read agent-c|tenant-b|segment-b|email|write
+agent-c|tenant-b|segment-a|email|read agent-c|tenant-b|segment-b|email|read
+agent-c|tenant-c|segment-a|name|read
+agent-a|tenant-a|segment-b|email|read
+agent-a|tenant-a|segment-b|name|read
+agent-a|tenant-a|segment-b|id|read agent-a|tenant-b|segment-b|id|read agent-a|tenant-c|segment-b|id|read
+agent-b|tenant-c|segment-b|name|read
+agent-b|tenant-b|segment-b|id|read
+agent-c|tenant-b|segment-b|id|read
+agent-a|tenant-c|segment-a|name|read
+agent-a|tenant-c|segment-a|email|write
+agent-c|tenant-a|segment-b|name|read agent-c|tenant-b|segment-b|name|read agent-c|tenant-c|segment-b|name|read
+agent-c|tenant-b|segment-b|name|read
+agent-c|tenant-b|segment-a|name|read
+agent-a|tenant-b|segment-b|email|read agent-a|tenant-b|segment-b|email|write
+agent-b|tenant-c|segment-a|email|read
+agent-c|tenant-a|segment-b|name|read
+agent-a|tenant-b|segment-a|id|read
+agent-b|tenant-b|segment-b|email|read agent-b|tenant-b|segment-b|email|write
+agent-b|tenant-a|segment-a|id|read agent-b|tenant-a|segment-b|id|read agent-b|tenant-b|segment-a|id|read agent-b|tenant-b|segment-b|id|read agent-b|tenant-c|segment-a|id|read agent-b|tenant-c|segment-b|id|read
+agent-b|tenant-a|segment-b|id|read agent-b|tenant-b|segment-b|id|read agent-b|tenant-c|segment-b|id|read
+agent-c|tenant-b|segment-b|email|write
+agent-b|tenant-b|segment-b|name|read
+agent-b|tenant-c|segment-b|id|read
+agent-c|tenant-a|segment-b|id|read
+agent-a|tenant-a|segment-a|name|read
+agent-c|tenant-c|segment-a|id|read
+agent-a|tenant-a|segment-a|id|read
+agent-b|tenant-a|segment-b|email|read agent-b|tenant-b|segment-b|email|read agent-b|tenant-c|segment-b|email|read
+agent-b|tenant-c|segment-b|email|read
+agent-b|tenant-a|segment-b|name|read agent-b|tenant-b|segment-b|name|read agent-b|tenant-c|segment-b|name|read
+agent-a|tenant-a|segment-b|email|read agent-a|tenant-a|segment-b|email|write
+agent-c|tenant-b|segment-a|email|write
+agent-a|tenant-a|segment-b|name|read agent-a|tenant-b|segment-b|name|read agent-a|tenant-c|segment-b|name|read
+agent-b|tenant-b|segment-b|email|read
+agent-b|tenant-a|segment-a|email|read agent-b|tenant-a|segment-a|email|write
+agent-a|tenant-c|segment-b|email|read
+agent-c|tenant-c|segment-a|email|read agent-c|tenant-c|segment-a|email|write agent-c|tenant-c|segment-b|email|read agent-c|tenant-c|segment-b|email|write
+agent-b|tenant-b|segment-a|name|read
+agent-c|tenant-a|segment-a|name|read agent-c|tenant-b|segment-a|name|read agent-c|tenant-c|segment-a|name|read
+agent-a|tenant-a|segment-b|email|read agent-a|tenant-b|segment-b|email|read agent-a|tenant-c|segment-b|email|read
+agent-a|tenant-c|segment-a|id|read
+agent-a|tenant-a|segment-a|id|read agent-a|tenant-b|segment-a|id|read agent-a|tenant-c|segment-a|id|read
+agent-b|tenant-c|segment-a|email|read agent-b|tenant-c|segment-b|email|read
+agent-b|tenant-a|segment-a|name|read agent-b|tenant-a|segment-b|name|read
+agent-a|tenant-c|segment-a|id|read agent-a|tenant-c|segment-b|id|read
+agent-b|tenant-a|segment-a|email|read agent-b|tenant-a|segment-a|email|write agent-b|tenant-a|segment-b|email|read agent-b|tenant-a|segment-b|email|write agent-b|tenant-b|segment-a|email|read agent-b|tenant-b|segment-a|email|write agent-b|tenant-b|segment-b|email|read agent-b|tenant-b|segment-b|email|write agent-b|tenant-c|segment-a|email|read agent-b|tenant-c|segment-a|email|write agent-b|tenant-c|segment-b|email|read agent-b|tenant-c|segment-b|email|write
+agent-a|tenant-c|segment-b|email|read agent-a|tenant-c|segment-b|email|write
+agent-a|tenant-a|segment-a|email|read agent-a|tenant-b|segment-a|email|read agent-a|tenant-c|segment-a|email|read
+agent-a|tenant-b|segment-a|email|read agent-a|tenant-b|segment-a|email|write
+agent-a|tenant-a|segment-b|email|write agent-a|tenant-b|segment-b|email|write agent-a|tenant-c|segment-b|email|write
+agent-c|tenant-a|segment-b|email|read agent-c|tenant-b|segment-b|email|read agent-c|tenant-c|segment-b|email|read
+agent-b|tenant-c|segment-b|email|read agent-b|tenant-c|segment-b|email|write
+agent-b|tenant-a|segment-a|id|read agent-b|tenant-a|segment-b|id|read
+agent-b|tenant-a|segment-b|id|read
+agent-c|tenant-a|segment-a|name|read
+agent-a|tenant-a|segment-a|email|read agent-a|tenant-a|segment-b|email|read
+agent-c|tenant-a|segment-b|email|write
+agent-a|tenant-b|segment-a|email|read
+agent-c|tenant-a|segment-a|id|read
+agent-c|tenant-a|segment-a|email|read agent-c|tenant-b|segment-a|email|read agent-c|tenant-c|segment-a|email|read
+agent-a|tenant-b|segment-b|email|read
+agent-a|tenant-a|segment-b|id|read
+agent-c|tenant-c|segment-a|email|read agent-c|tenant-c|segment-b|email|read
+agent-b|tenant-a|segment-a|email|read agent-b|tenant-a|segment-a|email|write agent-b|tenant-a|segment-b|email|read agent-b|tenant-a|segment-b|email|write
+agent-b|tenant-a|segment-b|email|read agent-b|tenant-a|segment-b|email|write
+agent-c|tenant-c|segment-b|email|read
+agent-b|tenant-a|segment-a|id|read agent-b|tenant-b|segment-a|id|read agent-b|tenant-c|segment-a|id|read
+agent-b|tenant-a|segment-a|name|read
+agent-c|tenant-b|segment-a|id|read
+agent-a|tenant-a|segment-b|email|write
+agent-a|tenant-b|segment-a|name|read
+agent-c|tenant-a|segment-b|email|read agent-c|tenant-a|segment-b|email|write
+agent-c|tenant-a|segment-b|email|read
+agent-c|tenant-b|segment-a|email|read
+agent-c|tenant-a|segment-a|email|read agent-c|tenant-a|segment-a|email|write agent-c|tenant-b|segment-a|email|read agent-c|tenant-b|segment-a|email|write agent-c|tenant-c|segment-a|email|read agent-c|tenant-c|segment-a|email|write
+agent-c|tenant-c|segment-a|email|read agent-c|tenant-c|segment-a|email|write
+agent-a|tenant-a|segment-a|id|read agent-a|tenant-a|segment-b|id|read
+agent-b|tenant-a|segment-b|email|read agent-b|tenant-a|segment-b|email|write agent-b|tenant-b|segment-b|email|read agent-b|tenant-b|segment-b|email|write agent-b|tenant-c|segment-b|email|read agent-b|tenant-c|segment-b|email|write
+agent-c|tenant-a|segment-a|name|read agent-c|tenant-a|segment-b|name|read
+agent-a|tenant-b|segment-a|name|read agent-a|tenant-b|segment-b|name|read
+agent-b|tenant-a|segment-a|id|read
+agent-b|tenant-c|segment-a|name|read agent-b|tenant-c|segment-b|name|read
+agent-c|tenant-a|segment-a|email|read agent-c|tenant-a|segment-a|email|write
+agent-a|tenant-a|segment-a|email|read
+agent-c|tenant-c|segment-a|id|read agent-c|tenant-c|segment-b|id|read
+agent-b|tenant-b|segment-a|email|read agent-b|tenant-b|segment-a|email|write
+agent-c|tenant-a|segment-a|email|read
+agent-b|tenant-c|segment-a|email|read agent-b|tenant-c|segment-a|email|write
+agent-a|tenant-b|segment-a|id|read agent-a|tenant-b|segment-b|id|read
+agent-b|tenant-b|segment-a|email|write
+agent-a|tenant-b|segment-b|name|read
+agent-c|tenant-c|segment-a|email|write
+agent-c|tenant-c|segment-a|email|read
+agent-c|tenant-a|segment-b|email|read agent-c|tenant-a|segment-b|email|write agent-c|tenant-b|segment-b|email|read agent-c|tenant-b|segment-b|email|write agent-c|tenant-c|segment-b|email|read agent-c|tenant-c|segment-b|email|write
+agent-c|tenant-b|segment-b|email|read
+agent-a|tenant-a|segment-a|email|write agent-a|tenant-a|segment-b|email|write
+agent-a|tenant-c|segment-a|name|read agent-a|tenant-c|segment-b|name|read
+agent-a|tenant-c|segment-a|email|read
+agent-c|tenant-b|segment-a|id|read agent-c|tenant-b|segment-b|id|read
+agent-b|tenant-a|segment-a|email|read agent-b|tenant-a|segment-b|email|read agent-b|tenant-b|segment-a|email|read agent-b|tenant-b|segment-b|email|read agent-b|tenant-c|segment-a|email|read agent-b|tenant-c|segment-b|email|read
+agent-b|tenant-a|segment-a|email|read agent-b|tenant-a|segment-a|email|write agent-b|tenant-b|segment-a|email|read agent-b|tenant-b|segment-a|email|write agent-b|tenant-c|segment-a|email|read agent-b|tenant-c|segment-a|email|write
+agent-b|tenant-a|segment-a|email|read agent-b|tenant-b|segment-a|email|read agent-b|tenant-c|segment-a|email|read
+agent-c|tenant-a|segment-a|id|read agent-c|tenant-b|segment-a|id|read agent-c|tenant-c|segment-a|id|read
+agent-b|tenant-a|segment-a|name|read agent-b|tenant-b|segment-a|name|read agent-b|tenant-c|segment-a|name|read
+agent-a|tenant-b|segment-a|email|write
+agent-b|tenant-a|segment-b|name|read
+agent-b|tenant-b|segment-a|id|read
+agent-a|tenant-c|segment-a|email|read agent-a|tenant-c|segment-a|email|write
+agent-b|tenant-b|segment-a|email|read agent-b|tenant-b|segment-a|email|write agent-b|tenant-b|segment-b|email|read agent-b|tenant-b|segment-b|email|write
+agent-b|tenant-a|segment-a|email|read
+agent-d|tenant-a|segment-b|email|read agent-d|tenant-a|segment-b|email|write
+agent-a|tenant-a|segment-a|name|read agent-a|tenant-a|segment-b|name|read agent-a|tenant-b|segment-a|name|read agent-a|tenant-b|segment-b|name|read agent-a|tenant-c|segment-a|name|read agent-a|tenant-c|segment-b|name|read
+agent-c|tenant-a|segment-a|name|read agent-c|tenant-a|segment-b|name|read agent-c|tenant-b|segment-a|name|read agent-c|tenant-b|segment-b|name|read agent-c|tenant-c|segment-a|name|read agent-c|tenant-c|segment-b|name|read
+agent-b|tenant-a|segment-b|email|read
+agent-b|tenant-b|segment-b|email|write
+agent-c|tenant-a|segment-a|email|read agent-c|tenant-a|segment-b|email|read
+agent-c|tenant-b|segment-a|email|read agent-c|tenant-b|segment-a|email|write
+agent-c|tenant-c|segment-b|email|read agent-c|tenant-c|segment-b|email|write
+agent-c|tenant-b|segment-a|name|read agent-c|tenant-b|segment-b|name|read
+agent-b|tenant-a|segment-a|email|write
+agent-c|tenant-a|segment-a|id|read agent-c|tenant-a|segment-b|id|read agent-c|tenant-b|segment-a|id|read agent-c|tenant-b|segment-b|id|read agent-c|tenant-c|segment-a|id|read agent-c|tenant-c|segment-b|id|read
+agent-a|tenant-a|segment-a|email|read agent-a|tenant-a|segment-a|email|write agent-a|tenant-a|segment-b|email|read agent-a|tenant-a|segment-b|email|write agent-a|tenant-b|segment-a|email|read agent-a|tenant-b|segment-a|email|write agent-a|tenant-b|segment-b|email|read agent-a|tenant-b|segment-b|email|write agent-a|tenant-c|segment-a|email|read agent-a|tenant-c|segment-a|email|write agent-a|tenant-c|segment-b|email|read agent-a|tenant-c|segment-b|email|write
+agent-a|tenant-a|segment-a|name|read agent-a|tenant-b|segment-a|name|read agent-a|tenant-c|segment-a|name|read
+agent-a|tenant-a|segment-a|id|read agent-a|tenant-a|segment-b|id|read agent-a|tenant-b|segment-a|id|read agent-a|tenant-b|segment-b|id|read agent-a|tenant-c|segment-a|id|read agent-a|tenant-c|segment-b|id|read
+agent-a|tenant-c|segment-a|email|read agent-a|tenant-c|segment-b|email|read
+agent-a|tenant-b|segment-a|email|read agent-a|tenant-b|segment-b|email|read
+agent-a|tenant-c|segment-b|id|read
+agent-c|tenant-a|segment-a|id|read agent-c|tenant-a|segment-b|id|read
+agent-c|tenant-c|segment-a|name|read agent-c|tenant-c|segment-b|name|read
+agent-c|tenant-b|segment-b|email|read agent-c|tenant-b|segment-b|email|write
+agent-a|tenant-c|segment-b|name|read
+agent-c|tenant-c|segment-b|email|write
+agent-b|tenant-b|segment-a|name|read agent-b|tenant-b|segment-b|name|read
+agent-a|tenant-a|segment-b|email|read agent-a|tenant-a|segment-b|email|write agent-a|tenant-b|segment-b|email|read agent-a|tenant-b|segment-b|email|write agent-a|tenant-c|segment-b|email|read agent-a|tenant-c|segment-b|email|write
+agent-b|tenant-a|segment-b|email|write
+agent-c|tenant-a|segment-a|email|read agent-c|tenant-a|segment-a|email|write agent-c|tenant-a|segment-b|email|read agent-c|tenant-a|segment-b|email|write
+agent-b|tenant-b|segment-a|email|read agent-b|tenant-b|segment-b|email|read
+agent-b|tenant-b|segment-a|id|read agent-b|tenant-b|segment-b|id|read
+agent-b|tenant-c|segment-a|email|read agent-b|tenant-c|segment-a|email|write agent-b|tenant-c|segment-b|email|read agent-b|tenant-c|segment-b|email|write
+agent-c|tenant-a|segment-b|id|read agent-c|tenant-b|segment-b|id|read agent-c|tenant-c|segment-b|id|read
+agent-b|tenant-a|segment-a|email|read agent-b|tenant-a|segment-b|email|read
+agent-a|tenant-b|segment-a|email|read agent-a|tenant-b|segment-a|email|write agent-a|tenant-b|segment-b|email|read agent-a|tenant-b|segment-b|email|write
+agent-b|tenant-c|segment-b|email|write
+agent-a|tenant-a|segment-a|email|read agent-a|tenant-a|segment-a|email|write
+agent-b|tenant-c|segment-a|id|read agent-b|tenant-c|segment-b|id|read
+agent-a|tenant-a|segment-a|email|read agent-a|tenant-a|segment-a|email|write agent-a|tenant-b|segment-a|email|read agent-a|tenant-b|segment-a|email|write agent-a|tenant-c|segment-a|email|read agent-a|tenant-c|segment-a|email|write
+agent-a|tenant-a|segment-a|email|read agent-a|tenant-a|segment-a|email|write agent-a|tenant-a|segment-b|email|read agent-a|tenant-a|segment-b|email|write
+agent-a|tenant-a|segment-a|name|read agent-a|tenant-a|segment-b|name|read
+agent-b|tenant-a|segment-a|name|read agent-b|tenant-a|segment-b|name|read agent-b|tenant-b|segment-a|name|read agent-b|tenant-b|segment-b|name|read agent-b|tenant-c|segment-a|name|read agent-b|tenant-c|segment-b|name|read
+agent-c|tenant-a|segment-a|email|write
+agent-a|tenant-c|segment-b|email|write
+agent-d|tenant-c|segment-b|name|read
+agent-b|tenant-c|segment-a|email|write
+agent-d|tenant-a|segment-b|name|read
+agent-d|tenant-b|segment-b|id|read
+agent-a|tenant-a|segment-a|email|read agent-a|tenant-a|segment-b|email|read agent-a|tenant-b|segment-a|email|read agent-a|tenant-b|segment-b|email|read agent-a|tenant-c|segment-a|email|read agent-a|tenant-c|segment-b|email|read
+agent-a|tenant-b|segment-b|email|write
+agent-c|tenant-a|segment-a|email|read agent-c|tenant-a|segment-a|email|write agent-c|tenant-a|segment-b|email|read agent-c|tenant-a|segment-b|email|write agent-c|tenant-b|segment-a|email|read agent-c|tenant-b|segment-a|email|write agent-c|tenant-b|segment-b|email|read agent-c|tenant-b|segment-b|email|write agent-c|tenant-c|segment-a|email|read agent-c|tenant-c|segment-a|email|write agent-c|tenant-c|segment-b|email|read agent-c|tenant-c|segment-b|email|write
+agent-d|tenant-b|segment-b|email|read
+agent-c|tenant-a|segment-a|email|read agent-c|tenant-a|segment-b|email|read agent-c|tenant-b|segment-a|email|read agent-c|tenant-b|segment-b|email|read agent-c|tenant-c|segment-a|email|read agent-c|tenant-c|segment-b|email|read
+agent-a|tenant-a|segment-a|email|write
+agent-d|tenant-c|segment-a|id|read
+agent-b|tenant-c|segment-a|email|write agent-b|tenant-c|segment-b|email|write
+agent-a|tenant-a|segment-a|email|write agent-a|tenant-a|segment-b|email|write agent-a|tenant-b|segment-a|email|write agent-a|tenant-b|segment-b|email|write agent-a|tenant-c|segment-a|email|write agent-a|tenant-c|segment-b|email|write
+agent-d|tenant-a|segment-a|id|read agent-d|tenant-a|segment-b|id|read
+agent-c|tenant-a|segment-a|email|write agent-c|tenant-a|segment-b|email|write
+agent-b|tenant-b|segment-a|email|write agent-b|tenant-b|segment-b|email|write
+agent-c|tenant-a|segment-a|email|write agent-c|tenant-b|segment-a|email|write agent-c|tenant-c|segment-a|email|write
+agent-b|tenant-a|segment-a|email|write agent-b|tenant-b|segment-a|email|write agent-b|tenant-c|segment-a|email|write
+agent-d|tenant-c|segment-b|email|read
+agent-b|tenant-a|segment-b|email|write agent-b|tenant-b|segment-b|email|write agent-b|tenant-c|segment-b|email|write
+agent-d|tenant-a|segment-b|id|read agent-d|tenant-b|segment-b|id|read agent-d|tenant-c|segment-b|id|read
+agent-d|tenant-a|segment-b|id|read
+agent-d|tenant-c|segment-a|email|read agent-d|tenant-c|segment-a|email|write

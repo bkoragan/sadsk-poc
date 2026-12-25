@@ -1,0 +1,1 @@
+{ "name": "sadsk-cedar-oracle", "private": true, "type": "module", "dependencies": { "@cedar-policy/cedar-wasm": "4.16.0" } }

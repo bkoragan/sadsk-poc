@@ -1,0 +1,23 @@
+Chain study with computed envelopes (5,000 chains, no handwritten bounds)
+
+Enforcement point can bound every dimension except data
+  permitted 4099, of these beyond a parent 0, refused 901; chains whose data stays within every parent 4515
+  refused, data beyond a parent, not coverable: [DATA]: 413
+  refused, data beyond a parent, outside the grammar: 72
+  refused, data within every parent, not coverable: [AGENTS]: 27
+  refused, data within every parent, not coverable: [AUDIENCE]: 2
+  refused, data within every parent, not coverable: [DATA]: 149
+  refused, data within every parent, not coverable: [PURPOSE]: 3
+  refused, data within every parent, outside the grammar: 235
+
+Enforcement point cannot bind a purpose at the statement
+  permitted 984, of these beyond a parent 0, refused 4016; chains whose data stays within every parent 4515
+  refused, data beyond a parent, not coverable: [DATA, PURPOSE]: 82
+  refused, data beyond a parent, not coverable: [DATA]: 331
+  refused, data beyond a parent, outside the grammar: 72
+  refused, data within every parent, not coverable: [AGENTS]: 27
+  refused, data within every parent, not coverable: [AUDIENCE]: 2
+  refused, data within every parent, not coverable: [DATA, PURPOSE]: 105
+  refused, data within every parent, not coverable: [DATA]: 44
+  refused, data within every parent, not coverable: [PURPOSE]: 3118
+  refused, data within every parent, outside the grammar: 235

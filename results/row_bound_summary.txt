@@ -1,0 +1,5 @@
+decisions changed=205
+permitted, beyond the grant with enforcement=0
+permitted, beyond the grant if the bound were not enforced=69
+refused although contained without enforcement=1379 of 2376
+refused although contained with enforcement=1456 of 2522

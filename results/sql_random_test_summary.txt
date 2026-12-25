@@ -1,0 +1,1 @@
+distinct=40000 accepted=34662 executed=25502 with_effect=4255 outside_record=0

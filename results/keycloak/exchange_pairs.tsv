@@ -1,0 +1,947 @@
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.id.read:tenant-c:segment-a	true	true
+customers.id.read:tenant-c:segment-a	customers.id.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.name.read:tenant-c:any	customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.id.read:tenant-a:any	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:any customers.ssn.read:tenant-c:any	false	false
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any	customers.email.read:tenant-c:any customers.email.write:tenant-c:any	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.write:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.write:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.write:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.name.read:tenant-a:segment-a	customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a customers.ssn.read:tenant-a:segment-a	false	false
+customers.ssn.read:tenant-b:segment-a	customers.ssn.read:tenant-b:segment-a	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.write:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.write:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:any customers.id.read:tenant-b:any	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a	customers.email.read:any:segment-a	true	true
+customers.id.read:tenant-a:segment-a	customers.id.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:any:segment-b	true	true
+customers.name.read:tenant-c:segment-b	customers.name.read:tenant-c:segment-b	true	true
+customers.id.read:tenant-a:any	customers.id.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:any:segment-b customers.id.read:any:segment-b	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.id.read:tenant-b:segment-a	true	true
+customers.id.read:tenant-a:segment-b	customers.id.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-c:segment-a	customers.email.read:tenant-c:segment-a	true	true
+customers.name.read:tenant-b:segment-b	customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.write:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.write:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.name.read:any:segment-a	true	true
+customers.name.read:any:segment-a	customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a	true	true
+customers.name.read:tenant-c:any	customers.name.read:tenant-c:any	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a	customers.email.read:tenant-a:segment-a	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:any:segment-b customers.id.read:any:segment-b	customers.email.read:tenant-b:segment-b	true	true
+customers.id.read:tenant-b:segment-b	customers.id.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.write:any:segment-b customers.id.read:any:segment-b	true	true
+customers.id.read:any:segment-b	customers.id.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a	customers.email.read:any:segment-a	false	false
+customers.email.read:any:segment-a	customers.email.read:any:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.name.read:tenant-b:any	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b	customers.id.read:tenant-b:segment-b customers.ssn.read:tenant-b:segment-b	false	false
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.write:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.write:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.write:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a	customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.write:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.write:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.write:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a	customers.id.read:tenant-b:segment-a	true	true
+customers.id.read:tenant-b:segment-a	customers.id.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.name.read:tenant-b:any	customers.name.read:tenant-b:any	true	true
+customers.name.read:any:any	customers.name.read:tenant-b:any	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a	customers.email.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a	true	true
+customers.id.read:tenant-b:any	customers.id.read:tenant-b:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	true	true
+customers.email.read:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:any	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.write:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	false	false
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.id.read:tenant-b:segment-a	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:any:segment-b customers.email.write:any:segment-b customers.name.read:any:segment-b	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:any:segment-a customers.name.read:any:segment-a	true	true
+customers.email.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:any:segment-b	customers.email.read:any:segment-b	true	true
+customers.email.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:any:any customers.email.write:any:any customers.name.read:any:any	false	false
+customers.email.read:any:any customers.email.write:any:any customers.name.read:any:any	customers.email.write:any:segment-a customers.name.read:any:segment-a	true	true
+customers.email.write:any:segment-a customers.name.read:any:segment-a	customers.name.read:any:segment-a	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.name.read:tenant-b:segment-a	customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.id.read:tenant-c:any	true	true
+customers.name.read:tenant-c:segment-a	customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b	true	true
+customers.email.read:tenant-a:any	customers.email.read:tenant-a:segment-a	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:any:segment-b customers.email.write:any:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b	true	true
+customers.name.read:any:segment-a	customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.id.read:tenant-c:any	customers.id.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.read:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:any:segment-a customers.email.write:any:segment-a	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:any:segment-b customers.name.read:any:segment-b	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.id.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.write:tenant-b:any customers.name.read:tenant-b:any	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.read:tenant-c:segment-a customers.id.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-c:segment-a customers.id.read:tenant-c:segment-a	customers.email.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.id.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.read:any:segment-b customers.name.read:any:segment-b	false	false
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:tenant-a:any customers.name.read:tenant-a:any	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.ssn.read:tenant-c:segment-a	false	false
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.id.read:tenant-b:segment-a	customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	false	false
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.id.read:any:segment-a	customers.id.read:any:segment-a	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.write:tenant-b:segment-a customers.name.read:tenant-b:segment-a	false	false
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.write:tenant-a:any customers.name.read:tenant-a:any	true	true
+customers.email.write:tenant-a:any customers.name.read:tenant-a:any	customers.email.write:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:any	true	true
+customers.email.read:tenant-c:any	customers.email.read:tenant-c:any	true	true
+customers.email.read:tenant-c:any	customers.email.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-b:any	customers.email.read:tenant-b:any	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b	true	true
+customers.id.read:tenant-c:any	customers.id.read:tenant-c:any	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.ssn.read:tenant-a:segment-b	false	false
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b customers.ssn.read:tenant-a:segment-b	false	false
+customers.name.read:any:segment-b	customers.name.read:any:segment-b	true	true
+customers.email.read:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	false	false
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.write:tenant-a:any customers.id.read:tenant-a:any	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a	true	true
+customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.id.read:tenant-b:segment-b	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:any:segment-a customers.id.read:any:segment-a	true	true
+customers.id.read:tenant-b:any	customers.id.read:tenant-b:segment-b	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.write:any:segment-a customers.id.read:any:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:any:segment-b customers.id.read:any:segment-b	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.id.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.name.read:any:segment-b	customers.email.read:any:segment-b customers.email.write:any:segment-b	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.id.read:tenant-b:segment-a	true	true
+customers.id.read:tenant-a:any	customers.id.read:tenant-b:segment-b	false	false
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:tenant-a:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:any:segment-b customers.id.read:any:segment-b	customers.email.read:tenant-a:segment-b customers.id.read:tenant-a:segment-b	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a	customers.email.read:tenant-c:segment-a	true	true
+customers.name.read:tenant-a:segment-b	customers.name.read:tenant-a:segment-b	true	true
+customers.id.read:tenant-c:segment-b	customers.id.read:tenant-c:segment-b	true	true
+customers.id.read:any:segment-a	customers.id.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.write:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any	customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.write:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a customers.id.read:tenant-a:segment-a	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	true	true
+customers.email.write:tenant-c:segment-a	customers.email.write:tenant-c:segment-a	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.write:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.name.read:any:segment-b	customers.email.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.id.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:segment-a	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.id.read:tenant-a:any customers.name.read:tenant-a:any	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b	customers.email.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.name.read:tenant-a:any	customers.name.read:tenant-a:any	true	true
+customers.name.read:tenant-a:any	customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b	customers.email.read:any:segment-b customers.email.write:any:segment-b	true	true
+customers.id.read:tenant-a:any	customers.id.read:tenant-a:any	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:segment-a customers.id.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b	customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b	true	true
+customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b	customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.id.read:any:segment-a	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.id.read:tenant-c:segment-b	true	true
+customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.write:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:any:any customers.email.write:any:any customers.name.read:any:any	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.write:any:segment-a customers.name.read:any:segment-a	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.write:any:segment-b customers.id.read:any:segment-b	false	false
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:any customers.email.write:tenant-c:any	true	true
+customers.id.read:any:segment-b	customers.id.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.read:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b	customers.email.read:tenant-b:segment-b	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:any:segment-a customers.email.write:any:segment-a customers.name.read:any:segment-a	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.name.read:any:segment-a	customers.email.read:any:segment-a customers.email.write:any:segment-a customers.name.read:any:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	false	false
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.name.read:tenant-a:any	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:segment-a	true	true
+customers.id.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	false	false
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	false	false
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b	customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:any:segment-a	true	true
+customers.email.read:any:segment-a	customers.email.read:any:segment-a customers.ssn.read:any:segment-a	false	false
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.write:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	true	true
+customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.id.read:any:segment-a customers.name.read:any:segment-a	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any	customers.email.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b	customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.id.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a	true	true
+customers.email.write:any:segment-a customers.id.read:any:segment-a	customers.id.read:any:segment-a	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	true	true
+customers.email.read:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	true	true
+customers.email.read:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:any customers.email.write:tenant-b:any	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.id.read:any:segment-a customers.name.read:any:segment-a	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any	customers.email.read:tenant-b:any	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	true	true
+customers.id.read:tenant-c:segment-b	customers.id.read:any:segment-b	false	false
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.ssn.read:tenant-c:segment-b	false	false
+customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.write:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:tenant-a:segment-b	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.ssn.read:any:segment-a	false	false
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b customers.id.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b customers.ssn.read:tenant-b:segment-b	false	false
+customers.email.read:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b customers.ssn.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.id.read:tenant-c:any	true	true
+customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a	customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:tenant-a:any customers.email.write:tenant-a:any	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b	customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b	true	true
+customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b	customers.id.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b	customers.email.read:tenant-c:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b	true	true
+customers.id.read:any:segment-a	customers.id.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.name.read:tenant-b:any	customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:any customers.name.read:tenant-b:any	true	true
+customers.id.read:tenant-b:any	customers.id.read:tenant-b:any	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.name.read:tenant-b:any	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	true	true
+customers.id.read:tenant-a:segment-b	customers.id.read:tenant-c:segment-b	false	false
+customers.name.read:tenant-b:any	customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a customers.ssn.read:tenant-b:segment-a	false	false
+customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	false	false
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.write:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a customers.id.read:tenant-a:segment-a	true	true
+customers.email.write:any:segment-b customers.id.read:any:segment-b	customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b	true	true
+customers.email.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:any:segment-b	true	true
+customers.email.read:any:segment-b	customers.email.read:tenant-b:segment-b	true	true
+customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a	customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b	true	true
+customers.name.read:any:segment-b	customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b	customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.id.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.id.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.id.read:tenant-b:any customers.name.read:tenant-b:any	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.name.read:any:segment-b	customers.email.write:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-b:segment-a customers.id.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	false	false
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	false	false
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b customers.ssn.read:tenant-c:segment-b	false	false
+customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.write:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:segment-a customers.id.read:tenant-c:segment-a	true	true
+customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:any:any customers.email.write:any:any	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.name.read:tenant-b:any	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.id.read:tenant-c:segment-b	customers.id.read:tenant-c:segment-b customers.ssn.read:tenant-c:segment-b	false	false
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.write:tenant-a:any customers.id.read:tenant-a:any	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b	true	true
+customers.id.read:any:segment-b	customers.id.read:any:segment-b	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.ssn.read:tenant-b:segment-a	false	false
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.write:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.write:tenant-c:any customers.id.read:tenant-c:any	customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b	true	true
+customers.name.read:tenant-b:segment-b	customers.name.read:tenant-c:segment-b	false	false
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.name.read:tenant-b:segment-a	false	false
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	false	false
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.write:tenant-c:any customers.name.read:tenant-c:any	true	true
+customers.email.write:tenant-c:any	customers.email.write:tenant-c:any	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a	customers.email.read:tenant-c:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:any:segment-a customers.email.write:any:segment-a customers.name.read:any:segment-a	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.name.read:any:segment-a	customers.email.write:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.id.read:tenant-b:any	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.id.read:any:segment-b	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.name.read:tenant-c:any	true	true
+customers.name.read:tenant-c:any	customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	false	false
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:any:segment-b	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.write:any:segment-b customers.name.read:any:segment-b	false	false
+customers.email.write:any:segment-b customers.name.read:any:segment-b	customers.email.write:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.write:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.write:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	false	false
+customers.name.read:any:segment-a	customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.name.read:any:segment-a	customers.name.read:any:segment-a	true	true
+customers.ssn.read:tenant-a:segment-a	customers.ssn.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:tenant-a:segment-b customers.id.read:tenant-a:segment-b	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.ssn.read:tenant-c:segment-a	customers.ssn.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:any:segment-a customers.id.read:any:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any	customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	false	false
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.write:any:segment-b customers.name.read:any:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:tenant-a:segment-b customers.id.read:tenant-a:segment-b	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a	customers.email.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.id.read:tenant-b:segment-b	true	true
+customers.email.write:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.write:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.id.read:tenant-c:segment-a	true	true
+customers.name.read:tenant-c:any	customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b customers.ssn.read:tenant-a:segment-b	false	false
+customers.email.read:tenant-a:any	customers.email.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.read:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	false	false
+customers.id.read:tenant-c:any	customers.id.read:tenant-c:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:any:any customers.id.read:any:any	true	true
+customers.email.read:any:any customers.id.read:any:any	customers.email.read:tenant-c:any customers.id.read:tenant-c:any	true	true
+customers.email.read:tenant-c:any customers.id.read:tenant-c:any	customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	false	false
+customers.email.read:any:segment-b	customers.email.read:tenant-a:segment-b	true	true
+customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.id.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a customers.ssn.read:tenant-b:segment-a	false	false
+customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.ssn.read:tenant-b:segment-b	false	false
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.name.read:tenant-a:any	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a customers.ssn.read:tenant-b:segment-a	false	false
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.id.read:tenant-c:segment-b	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:any:any customers.name.read:any:any	true	true
+customers.email.read:tenant-c:segment-a customers.id.read:tenant-c:segment-a	customers.email.read:tenant-c:segment-a customers.id.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.write:any:segment-a	customers.email.write:any:segment-a	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.id.read:any:segment-b customers.name.read:any:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:tenant-b:segment-b customers.id.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-b:segment-b customers.id.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.id.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-b:any customers.email.write:tenant-b:any	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:any:segment-a	true	true
+customers.email.read:any:segment-a	customers.email.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.write:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.write:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.write:any:segment-a customers.id.read:any:segment-a	false	false
+customers.email.write:any:segment-a customers.id.read:any:segment-a	customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a	true	true
+customers.email.write:any:segment-b customers.id.read:any:segment-b	customers.id.read:any:segment-b	true	true
+customers.id.read:any:segment-b	customers.id.read:tenant-c:segment-b customers.ssn.read:tenant-c:segment-b	false	false
+customers.email.write:tenant-b:segment-a	customers.email.write:tenant-b:segment-a	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a	true	true
+customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a	customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a	true	true
+customers.email.read:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.write:any:segment-b customers.name.read:any:segment-b	customers.email.write:any:segment-b customers.name.read:any:segment-b	true	true
+customers.name.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	false	false
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.id.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	false	false
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.name.read:tenant-c:segment-b	true	true
+customers.email.write:tenant-c:segment-b	customers.email.write:tenant-c:segment-b	true	true
+customers.email.write:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	false	false
+customers.email.write:tenant-a:segment-b	customers.email.write:tenant-a:segment-b	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any	true	true
+customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.read:tenant-b:segment-a	false	false
+customers.email.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:tenant-c:segment-b	true	true
+customers.name.read:tenant-a:any	customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-a:segment-a customers.id.read:tenant-a:segment-a	customers.id.read:tenant-a:segment-a	true	true
+customers.id.read:tenant-c:segment-a	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	false	false
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b	customers.email.read:any:segment-b customers.email.write:any:segment-b	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	false	false
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b	true	true
+customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a	customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-a:any	customers.email.read:tenant-a:any	true	true
+customers.id.read:tenant-a:any	customers.id.read:tenant-a:segment-a	true	true
+customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b	customers.id.read:tenant-b:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.write:tenant-b:segment-b	customers.email.write:tenant-b:segment-b	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.write:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.read:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	false	false
+customers.email.read:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.id.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b customers.ssn.read:tenant-b:segment-b	false	false
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b customers.ssn.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b customers.ssn.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b customers.id.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.id.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b	true	true
+customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b	customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b	true	true
+customers.id.read:tenant-c:any	customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	false	false
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any	customers.email.read:tenant-a:any customers.email.write:tenant-a:any	true	true
+customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b	customers.id.read:tenant-c:segment-b	true	true
+customers.name.read:any:segment-b	customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.write:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a	customers.id.read:tenant-b:segment-a	true	true
+customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	false	false
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.write:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.write:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.write:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.write:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.ssn.read:any:segment-a	customers.email.read:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.ssn.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.id.read:tenant-b:segment-b	false	false
+customers.name.read:any:segment-b	customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b	customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	false	false
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.write:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.ssn.read:tenant-a:segment-a	false	false
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.ssn.read:tenant-b:segment-a	false	false
+customers.email.write:any:segment-b customers.name.read:any:segment-b	customers.email.write:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:any customers.name.read:tenant-c:any	true	true
+customers.email.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:any customers.name.read:tenant-c:any	true	true
+customers.email.read:tenant-c:any customers.name.read:tenant-c:any	customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	false	false
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:tenant-c:segment-a customers.id.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.read:tenant-c:segment-a	false	false
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any	customers.id.read:tenant-b:any	true	true
+customers.id.read:any:segment-b	customers.id.read:tenant-a:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.id.read:tenant-c:any customers.name.read:tenant-c:any	true	true
+customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.id.read:tenant-c:segment-b	true	true
+customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.write:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.write:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b customers.ssn.read:any:segment-b	false	false
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.write:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.name.read:any:any	customers.name.read:any:any	true	true
+customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.id.read:any:segment-b customers.name.read:any:segment-b	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.write:any:any customers.id.read:any:any	customers.email.write:any:segment-a customers.id.read:any:segment-a	true	true
+customers.email.read:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any	customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a	true	true
+customers.email.read:any:segment-b	customers.email.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.id.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	false	false
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any	true	true
+customers.email.read:tenant-a:segment-b customers.id.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b customers.id.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.id.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	false	false
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b	customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.id.read:tenant-b:segment-b	true	true
+customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any	customers.email.read:tenant-b:any customers.email.write:tenant-b:any	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a customers.ssn.read:tenant-c:segment-a	false	false
+customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	false	false
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.name.read:any:segment-a	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a	true	true
+customers.email.write:any:segment-b customers.id.read:any:segment-b	customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.id.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.ssn.read:tenant-a:segment-b	false	false
+customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a	customers.id.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a	true	true
+customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b	true	true
+customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.id.read:tenant-b:segment-a	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a	true	true
+customers.email.write:any:segment-b customers.name.read:any:segment-b	customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	false	false
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:tenant-a:any customers.id.read:tenant-a:any	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a	false	false
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.write:any:any customers.id.read:any:any	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a	customers.email.read:tenant-c:segment-a customers.id.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.read:tenant-a:segment-a customers.id.read:tenant-a:segment-a	false	false
+customers.email.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:any:segment-a	customers.email.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a	customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.write:tenant-b:any customers.name.read:tenant-b:any customers.ssn.read:tenant-b:any	false	false
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b	customers.email.read:any:segment-b	false	false
+customers.email.write:tenant-a:any customers.id.read:tenant-a:any	customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a	true	true
+customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a	customers.id.read:tenant-a:segment-a	true	true
+customers.id.read:any:segment-b	customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	false	false
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.id.read:any:any	customers.id.read:any:any	true	true
+customers.id.read:any:any	customers.id.read:tenant-c:any	true	true
+customers.email.write:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b	customers.id.read:tenant-c:segment-b	true	true
+customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b	customers.id.read:any:segment-b	false	false
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.ssn.read:tenant-b:segment-a	customers.id.read:tenant-b:segment-a customers.ssn.read:tenant-b:segment-a	true	true
+customers.email.write:tenant-a:any customers.id.read:tenant-a:any	customers.email.write:tenant-a:any customers.id.read:tenant-a:any	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.name.read:tenant-c:any	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.read:tenant-c:segment-a	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b	true	true
+customers.id.read:any:segment-a	customers.id.read:tenant-b:segment-a	true	true
+customers.id.read:any:any	customers.id.read:any:segment-a	true	true
+customers.email.read:tenant-a:segment-b customers.id.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	false	false
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.id.read:tenant-b:any	true	true
+customers.email.write:any:segment-a customers.id.read:any:segment-a	customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.ssn.read:tenant-b:segment-a	false	false
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.id.read:any:segment-a customers.name.read:any:segment-a	true	true
+customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.name.read:any:any	customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.write:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a customers.id.read:tenant-a:segment-a	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a	true	true
+customers.email.write:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	false	false
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.name.read:tenant-c:any	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b	true	true
+customers.email.read:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.id.read:any:segment-b customers.name.read:any:segment-b	true	true
+customers.name.read:tenant-a:segment-a	customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	false	false
+customers.email.read:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.name.read:any:segment-a	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.write:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any	customers.id.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b	true	true
+customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	false	false
+customers.email.read:any:segment-a customers.name.read:any:segment-a	customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.name.read:any:segment-a	customers.email.write:any:segment-a customers.name.read:any:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-c:any	customers.email.read:tenant-c:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a	customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.write:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.id.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	false	false
+customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b customers.ssn.read:tenant-c:segment-b	false	false
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.write:tenant-c:any customers.id.read:tenant-c:any	true	true
+customers.email.write:tenant-c:any customers.id.read:tenant-c:any	customers.id.read:tenant-c:segment-b	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.write:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.read:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	false	false
+customers.email.read:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b customers.id.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	false	false
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.name.read:tenant-a:segment-b	true	true
+customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a	customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.ssn.read:tenant-a:segment-a	false	false
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:tenant-a:any	true	true
+customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b customers.ssn.read:any:segment-b	customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b customers.ssn.read:tenant-a:segment-b	true	true
+customers.name.read:tenant-c:segment-a	customers.name.read:any:segment-a	false	false
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:tenant-a:segment-a customers.id.read:tenant-a:segment-a	true	true
+customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	false	false
+customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.name.read:tenant-a:segment-a	true	true
+customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b customers.id.read:tenant-c:segment-b	true	true
+customers.id.read:tenant-a:segment-b	customers.id.read:any:segment-b	false	false
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.write:tenant-b:any customers.id.read:tenant-b:any	true	true
+customers.email.write:tenant-b:any customers.name.read:tenant-b:any	customers.email.write:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any	customers.email.read:tenant-b:any customers.email.write:tenant-b:any	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.id.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	false	false
+customers.name.read:tenant-b:segment-a	customers.name.read:any:segment-a	false	false
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.name.read:tenant-c:segment-a	false	false
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:any	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-b:any	true	true
+customers.email.read:any:segment-b	customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	false	false
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.id.read:tenant-b:segment-a	false	false
+customers.email.read:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.id.read:tenant-c:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:any:segment-b customers.email.write:any:segment-b	true	true
+customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.write:any:any customers.id.read:any:any	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.write:tenant-c:any customers.name.read:tenant-c:any customers.ssn.read:tenant-c:any	false	false
+customers.email.write:tenant-c:any customers.name.read:tenant-c:any customers.ssn.read:tenant-c:any	customers.email.write:tenant-c:any customers.ssn.read:tenant-c:any	true	true
+customers.email.write:tenant-c:any customers.ssn.read:tenant-c:any	customers.email.write:tenant-c:any customers.ssn.read:tenant-c:any	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.write:any:segment-b customers.id.read:any:segment-b	true	true
+customers.email.read:tenant-b:any	customers.email.read:tenant-b:segment-b customers.ssn.read:tenant-b:segment-b	false	false
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.id.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a	customers.id.read:tenant-a:segment-a	true	true
+customers.name.read:any:any	customers.name.read:tenant-a:any	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.read:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	false	false
+customers.email.read:tenant-a:segment-a customers.id.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.name.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:any customers.ssn.read:tenant-b:any	false	false
+customers.email.read:tenant-b:any customers.ssn.read:tenant-b:any	customers.email.read:tenant-b:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.id.read:any:any customers.name.read:any:any	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:segment-b	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.write:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.write:any:any customers.name.read:any:any	true	true
+customers.email.write:any:any customers.name.read:any:any	customers.email.write:tenant-c:any customers.name.read:tenant-c:any	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.id.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.ssn.read:tenant-b:segment-b	false	false
+customers.name.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	false	false
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.email.read:any:segment-b customers.email.write:any:segment-b	false	false
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.write:tenant-c:any customers.id.read:tenant-c:any	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.write:tenant-a:segment-b customers.name.read:tenant-a:segment-b customers.ssn.read:tenant-a:segment-b	false	false
+customers.ssn.read:tenant-a:segment-b	customers.ssn.read:tenant-a:segment-b	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.id.read:any:segment-a customers.name.read:any:segment-a	false	false
+customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	true	true
+customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.id.read:tenant-a:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.name.read:any:any	true	true
+customers.name.read:tenant-b:segment-b	customers.name.read:tenant-b:segment-b customers.ssn.read:tenant-b:segment-b	false	false
+customers.name.read:tenant-b:segment-b customers.ssn.read:tenant-b:segment-b	customers.ssn.read:tenant-b:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.name.read:any:segment-b	true	true
+customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.write:tenant-b:any customers.name.read:tenant-b:any	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	false	false
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b	customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b	true	true
+customers.email.write:tenant-b:any customers.name.read:tenant-b:any customers.ssn.read:tenant-b:any	customers.name.read:tenant-b:segment-a customers.ssn.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.id.read:tenant-b:segment-b	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.id.read:any:segment-a customers.name.read:any:segment-a customers.ssn.read:any:segment-a	false	false
+customers.id.read:any:segment-a customers.name.read:any:segment-a customers.ssn.read:any:segment-a	customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a customers.ssn.read:tenant-a:segment-a	true	true
+customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b customers.ssn.read:tenant-c:segment-b	false	false
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.ssn.read:tenant-b:segment-b	false	false
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:segment-b customers.id.read:tenant-b:segment-b	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	false	false
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.ssn.read:tenant-b:segment-b	customers.ssn.read:tenant-b:segment-b	true	true
+customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a	customers.email.read:any:segment-a	false	false
+customers.name.read:tenant-b:segment-b	customers.name.read:any:segment-b	false	false
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any customers.ssn.read:tenant-c:any	false	false
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	true	true
+customers.email.write:tenant-c:any customers.id.read:tenant-c:any	customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.write:tenant-a:segment-b customers.name.read:tenant-a:segment-b	false	false
+customers.email.write:any:segment-b customers.name.read:any:segment-b	customers.name.read:any:segment-b	true	true
+customers.id.read:any:any	customers.id.read:tenant-b:any	true	true
+customers.email.read:tenant-c:segment-a	customers.email.read:tenant-b:segment-a	false	false
+customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	false	false
+customers.email.read:any:segment-a customers.ssn.read:any:segment-a	customers.ssn.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:any:segment-a	customers.email.read:tenant-c:segment-a	true	true
+customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b	false	false
+customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	false	false
+customers.email.read:tenant-b:segment-a customers.id.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.id.read:tenant-b:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-c:any customers.name.read:tenant-c:any	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:any customers.id.read:tenant-c:any	true	true
+customers.email.read:tenant-c:any customers.id.read:tenant-c:any	customers.id.read:tenant-c:segment-b	true	true
+customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.ssn.read:tenant-b:segment-a	false	false
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a	true	true
+customers.email.write:any:segment-b customers.id.read:any:segment-b	customers.id.read:tenant-c:segment-b	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any	customers.email.read:tenant-b:any	true	true
+customers.email.read:tenant-c:segment-a customers.id.read:tenant-c:segment-a	customers.id.read:tenant-c:segment-a	true	true
+customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.write:tenant-b:any customers.name.read:tenant-b:any	customers.email.write:tenant-b:any customers.name.read:tenant-b:any	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.name.read:tenant-b:any	true	true
+customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	false	false
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a	customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	false	false
+customers.name.read:tenant-b:segment-a	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	false	false
+customers.email.read:any:any customers.email.write:any:any	customers.email.read:any:segment-a customers.email.write:any:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:any:any	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	false	false
+customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a customers.ssn.read:tenant-b:segment-a	false	false
+customers.name.read:tenant-c:segment-a	customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	false	false
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.name.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.ssn.read:tenant-c:segment-b	false	false
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-a:any customers.email.write:tenant-a:any	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	false	false
+customers.email.read:any:segment-b customers.id.read:any:segment-b	customers.email.read:any:segment-b customers.id.read:any:segment-b	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.name.read:any:segment-b	true	true
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b	customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	false	false
+customers.email.read:tenant-c:segment-b customers.id.read:tenant-c:segment-b	customers.id.read:tenant-c:segment-b	true	true
+customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-b:segment-b	customers.email.read:any:segment-b	false	false
+customers.email.read:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.id.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-b:segment-b customers.id.read:tenant-b:segment-b	customers.id.read:tenant-b:segment-b	true	true
+customers.email.read:any:any	customers.email.read:any:any	true	true
+customers.email.write:tenant-b:any customers.id.read:tenant-b:any	customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:tenant-b:segment-a customers.id.read:tenant-b:segment-a	true	true
+customers.name.read:tenant-a:segment-a	customers.name.read:tenant-a:segment-a customers.ssn.read:tenant-a:segment-a	false	false
+customers.name.read:tenant-a:segment-a customers.ssn.read:tenant-a:segment-a	customers.name.read:tenant-a:segment-a customers.ssn.read:tenant-a:segment-a	true	true
+customers.id.read:tenant-b:segment-b	customers.id.read:tenant-c:segment-b	false	false
+customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.id.read:tenant-b:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	false	false
+customers.email.write:any:segment-a customers.id.read:any:segment-a	customers.id.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.write:tenant-b:any customers.name.read:tenant-b:any	false	false
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.read:tenant-c:segment-a customers.id.read:tenant-c:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.id.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-b:any	customers.email.read:tenant-b:segment-b	true	true
+customers.name.read:tenant-c:any	customers.name.read:tenant-a:segment-a	false	false
+customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	true	true
+customers.id.read:tenant-b:any	customers.id.read:tenant-a:segment-b	false	false
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any	customers.email.read:tenant-c:any	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.name.read:tenant-a:segment-b	true	true
+customers.id.read:tenant-b:segment-a	customers.id.read:any:segment-a	false	false
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a	customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a	true	true
+customers.email.write:any:segment-b customers.id.read:any:segment-b	customers.id.read:tenant-a:segment-b	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:any:segment-a customers.email.write:any:segment-a	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a	customers.email.read:any:segment-a customers.email.write:any:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a customers.ssn.read:tenant-b:segment-a	false	false
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a	true	true
+customers.email.read:tenant-b:any	customers.email.read:tenant-b:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:any:segment-b customers.email.write:any:segment-b customers.name.read:any:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.name.read:any:segment-b	customers.email.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.write:tenant-b:any customers.id.read:tenant-b:any	true	true
+customers.email.write:tenant-b:any customers.id.read:tenant-b:any	customers.id.read:tenant-b:segment-a	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:tenant-a:segment-a customers.id.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-a:segment-a customers.id.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a customers.id.read:tenant-a:segment-a	true	true
+customers.name.read:any:any	customers.name.read:tenant-c:any	true	true
+customers.name.read:tenant-a:any	customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	false	false
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b	customers.id.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.write:any:segment-a customers.name.read:any:segment-a	false	false
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any	customers.email.read:tenant-a:any	true	true
+customers.email.read:any:segment-a	customers.email.read:tenant-b:segment-a customers.ssn.read:tenant-b:segment-a	false	false
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	false	false
+customers.email.write:tenant-c:any customers.name.read:tenant-c:any	customers.email.write:tenant-c:any customers.name.read:tenant-c:any	true	true
+customers.email.read:any:any customers.email.write:any:any customers.name.read:any:any	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.name.read:any:segment-a	customers.email.write:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.write:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-c:segment-b customers.id.read:tenant-c:segment-b	true	true
+customers.name.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b customers.name.read:tenant-b:segment-b	false	false
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.id.read:any:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.read:any:any customers.id.read:any:any customers.name.read:any:any	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:tenant-c:segment-b	true	true
+customers.email.write:tenant-a:any customers.name.read:tenant-a:any	customers.name.read:tenant-a:segment-a	true	true
+customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.name.read:tenant-b:segment-a	true	true
+customers.email.write:any:segment-a customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.email.write:any:segment-a customers.id.read:any:segment-a	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:tenant-b:segment-b	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.write:any:segment-b customers.name.read:any:segment-b	true	true
+customers.email.read:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	true	true
+customers.email.read:tenant-b:segment-a customers.email.write:tenant-b:segment-a customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	customers.email.read:any:segment-a customers.id.read:any:segment-a	false	false
+customers.email.read:any:segment-a customers.id.read:any:segment-a	customers.email.read:tenant-c:segment-a customers.id.read:tenant-c:segment-a	true	true
+customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.id.read:tenant-b:segment-a customers.name.read:tenant-b:segment-a	false	false
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.id.read:tenant-a:any customers.name.read:tenant-a:any	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.id.read:any:segment-b	true	true
+customers.email.read:any:segment-a customers.email.write:any:segment-a customers.id.read:any:segment-a	customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a	true	true
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.write:tenant-c:any customers.name.read:tenant-c:any	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:tenant-c:segment-b customers.id.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-c:segment-b customers.id.read:tenant-c:segment-b	customers.email.read:tenant-c:segment-b	true	true
+customers.email.read:tenant-c:segment-b customers.email.write:tenant-c:segment-b customers.id.read:tenant-c:segment-b	customers.email.write:any:segment-b customers.id.read:any:segment-b	false	false
+customers.email.read:tenant-c:any customers.email.write:tenant-c:any customers.id.read:tenant-c:any customers.name.read:tenant-c:any	customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a	false	false
+customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.write:tenant-a:segment-a customers.name.read:tenant-a:segment-a	true	true
+customers.ssn.read:tenant-c:segment-b	customers.ssn.read:tenant-c:segment-b	true	true
+customers.email.write:any:segment-a	customers.email.write:tenant-b:segment-a	true	true
+customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	false	false
+customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b customers.email.write:tenant-a:segment-b customers.ssn.read:tenant-a:segment-b	false	false
+customers.id.read:any:segment-a customers.name.read:any:segment-a	customers.id.read:any:segment-a customers.name.read:any:segment-a	true	true
+customers.email.read:tenant-b:any customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b	true	true
+customers.id.read:any:any	customers.id.read:tenant-a:any	true	true
+customers.email.read:tenant-b:segment-b customers.email.write:tenant-b:segment-b customers.id.read:tenant-b:segment-b	customers.email.read:tenant-b:segment-b customers.id.read:tenant-b:segment-b	true	true
+customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.id.read:tenant-a:any customers.name.read:tenant-a:any	true	true
+customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.id.read:tenant-a:any	true	true
+customers.email.read:any:any customers.email.write:any:any	customers.email.read:any:any customers.email.write:any:any	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.read:tenant-a:segment-a	true	true
+customers.name.read:tenant-a:segment-b	customers.name.read:tenant-c:segment-b	false	false
+customers.email.read:tenant-a:any	customers.email.read:tenant-a:any customers.ssn.read:tenant-a:any	false	false
+customers.email.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:tenant-a:segment-a	true	true
+customers.email.read:tenant-c:segment-a customers.email.write:tenant-c:segment-a customers.id.read:tenant-c:segment-a customers.name.read:tenant-c:segment-a	customers.email.write:tenant-a:segment-a customers.name.read:tenant-a:segment-a	false	false
+customers.name.read:any:any	customers.name.read:any:segment-b	true	true
+customers.email.read:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.email.read:tenant-a:segment-b customers.id.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a customers.id.read:tenant-a:segment-a customers.name.read:tenant-a:segment-a	customers.email.read:any:segment-a	false	false
+customers.email.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:any:segment-b customers.email.write:any:segment-b customers.id.read:any:segment-b customers.name.read:any:segment-b	customers.email.read:any:segment-b customers.email.write:any:segment-b customers.ssn.read:any:segment-b	false	false
+customers.email.read:any:segment-a customers.email.write:any:segment-a	customers.email.read:tenant-a:segment-a customers.email.write:tenant-a:segment-a	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:tenant-a:segment-b customers.id.read:tenant-a:segment-b customers.name.read:tenant-a:segment-b	true	true
+customers.email.read:tenant-a:any customers.email.write:tenant-a:any customers.id.read:tenant-a:any customers.name.read:tenant-a:any	customers.email.read:any:any customers.email.write:any:any customers.name.read:any:any	false	false
+customers.email.read:any:any customers.email.write:any:any customers.id.read:any:any customers.name.read:any:any	customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	true	true
+customers.email.write:tenant-b:any customers.id.read:tenant-b:any customers.name.read:tenant-b:any	customers.id.read:tenant-b:any customers.name.read:tenant-b:any	true	true

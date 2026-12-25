@@ -1,0 +1,124 @@
+plugins {
+    id 'java'
+}
+
+// SADSK: Semantic Authority Delegation Safety Kernel (research artifact, manuscript revision 3, draft).
+group = 'io.sadsk'
+version = '3.0.0-draft'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of((findProperty('jdk') ?: '17') as int)
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+sourceSets {
+    // Wire-level experiment: drives the real Verifier/adapters and an H2 database oracle.
+    experiment {
+        compileClasspath += sourceSets.main.output
+        runtimeClasspath += sourceSets.main.output
+    }
+    // Round-trip tests reuse the independent H2 ground-truth oracle.
+    test {
+        compileClasspath += sourceSets.experiment.output
+        runtimeClasspath += sourceSets.experiment.output
+    }
+}
+
+dependencies {
+    testImplementation platform('org.junit:junit-bom:5.10.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testImplementation 'org.junit.jupiter:junit-jupiter-params'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+    testImplementation 'com.h2database:h2:2.3.232'
+    experimentImplementation 'com.h2database:h2:2.3.232'
+    // Only for the optional PostgreSQL baseline.
+    experimentRuntimeOnly 'org.postgresql:postgresql:42.7.4'
+}
+
+test {
+    useJUnitPlatform()
+}
+
+tasks.register('wireExperiment', JavaExec) {
+    group = 'verification'
+    description = 'Runs the fixed-seed wire-level SQL experiment against H2 and writes results/wire_*.'
+    classpath = sourceSets.experiment.runtimeClasspath
+    mainClass = 'sadsk.experiment.WireExperiment'
+    args file('results').absolutePath
+    javaLauncher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of((findProperty('jdk') ?: '17') as int) }
+}
+
+
+// Optional: ./gradlew postgresBaseline -Ppg=jdbc:postgresql://localhost:5433/postgres?user=postgres
+tasks.register('postgresBaseline', JavaExec) {
+    group = 'verification'
+    description = 'Runs the statements of the wire experiment under PostgreSQL column grants and row-level security.'
+    classpath = sourceSets.experiment.runtimeClasspath
+    mainClass = 'sadsk.experiment.PostgresBaseline'
+    args file('results').absolutePath, (findProperty('pg') ?: '')
+}
+
+// The chain study has two steps: write the distinct Cedar policies, evaluate them with the Cedar
+// engine (node cedar/evaluate.mjs), then decide every chain. The engine's answers are stored in
+// results/, so the second step also runs without Node.
+['chainPolicies', 'chainExperiment'].each { n ->
+    tasks.register(n, JavaExec) {
+        group = 'verification'
+        classpath = sourceSets.experiment.runtimeClasspath
+        mainClass = 'sadsk.experiment.ChainExperiment'
+        args n == 'chainPolicies' ? 'policies' : 'run', file('results').absolutePath, file('src/test/resources/vectors/cedar.tsv').absolutePath
+    }
+}
+
+tasks.register('sqlRandomTest', JavaExec) {
+    group = 'verification'
+    description = 'Checks 40,000 random SQL statements against H2.'
+    classpath = sourceSets.experiment.runtimeClasspath
+    mainClass = 'sadsk.experiment.SqlRandomTest'
+    args file('results').absolutePath
+}
+
+// Parent-list study: the same two steps as the chain study, with files in results/parent_list.
+['parentListPolicies', 'parentListExperiment'].each { n ->
+    tasks.register(n, JavaExec) {
+        group = 'verification'
+        classpath = sourceSets.experiment.runtimeClasspath
+        mainClass = 'sadsk.experiment.ParentListExperiment'
+        args n == 'parentListPolicies' ? 'policies' : 'run', file('results').absolutePath
+    }
+}
+
+// Token exchanges of the chain study, as input for keycloak/evaluate.mjs.
+tasks.register('exchangePairs', JavaExec) {
+    group = 'verification'
+    classpath = sourceSets.experiment.runtimeClasspath
+    mainClass = 'sadsk.experiment.ExchangePairs'
+    args file('results').absolutePath
+}
+
+// End-to-end study with a scratch Keycloak server, the Cedar engine and a scratch PostgreSQL
+// database. See e2e/README.txt for the steps.
+['e2eScopes', 'e2eStudy', 'e2eRandomTest'].each { n ->
+    tasks.register(n, JavaExec) {
+        group = 'verification'
+        classpath = sourceSets.experiment.runtimeClasspath
+        mainClass = 'sadsk.experiment.EndToEnd'
+        args([e2eScopes: 'scopes', e2eStudy: 'run', e2eRandomTest: 'random'][n], file('results').absolutePath, findProperty('pg') ?: '',
+                findProperty('kc') ?: 'http://127.0.0.1:8180', findProperty('cedarServer') ?: file('e2e/cedar_server.mjs').absolutePath)
+        if (findProperty('cases')) args findProperty('cases')
+        javaLauncher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of((findProperty('jdk') ?: '17') as int) }
+    }
+}
+
+// The chain study with envelopes computed by the verifier; uses the stored Cedar engine answers.
+tasks.register('coverageExperiment', JavaExec) {
+    group = 'verification'
+    classpath = sourceSets.experiment.runtimeClasspath
+    mainClass = 'sadsk.experiment.CoverageExperiment'
+    args file('results').absolutePath
+}

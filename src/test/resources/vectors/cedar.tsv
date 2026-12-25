@@ -1,0 +1,35 @@
+# Cedar permit-policy conformance vectors (grammar cedar-permit-constrained-subset 2.0.0; Cedar language reference policy grammar).
+# Parent: sadsk.experiment.Fixtures.parent(); agents {agent-a, agent-b}; depth 2 (a Cedar grant is a delegation hop).
+# Expected outcomes hand-authored from the declared grammar in CedarAdapter's Javadoc.
+# Columns: id, category, expected_decision, expected_data, expected_rows, input. \n denotes LF.
+C01	positive	PERMIT	tenant-a|segment-a|customers|name|READ	100	permit(principal == Agent::"agent-b", action == Action::"read", resource == Column::"customers.name") when { context.tenant == "tenant-a" && context.segment == "segment-a" };
+C02	encoding	PERMIT	tenant-a|segment-a|customers|email|READ	100	permit(\n  principal == Agent::"agent-a",\n  action in [Action::"read"],\n  resource == Column::"customers.email"\n) when {\n  context.segment == "segment-a" && context.tenant == "tenant-a"\n};
+C03	positive	PERMIT	tenant-a|segment-a|customers|email|WRITE	100	permit(principal == Agent::"agent-b", action == Action::"write", resource == Column::"customers.email") when { context.tenant == "tenant-a" && context.segment == "segment-a" };
+C04	omitted	DENY	*|*|customers|name|READ	100	permit(principal == Agent::"agent-b", action == Action::"read", resource == Column::"customers.name");
+C05	wildcard	DENY	tenant-a|segment-a|customers|*|READ	100	permit(principal == Agent::"agent-b", action == Action::"read", resource == Table::"customers") when { context.tenant == "tenant-a" && context.segment == "segment-a" };
+C06	negative	DENY	tenant-a|segment-a|customers|name|READ	100	permit(principal == Agent::"agent-z", action == Action::"read", resource == Column::"customers.name") when { context.tenant == "tenant-a" && context.segment == "segment-a" };
+C07	negative	DENY	tenant-a|segment-a|customers|name|WRITE	100	permit(principal == Agent::"agent-b", action == Action::"write", resource == Column::"customers.name") when { context.tenant == "tenant-a" && context.segment == "segment-a" };
+C08	negative	DENY	tenant-a|segment-a|customers|*|DELETE	100	permit(principal == Agent::"agent-b", action == Action::"delete", resource == Column::"customers.name") when { context.tenant == "tenant-a" && context.segment == "segment-a" };
+C09	negative	DENY	tenant-a|segment-a|customers|name|READ;tenant-a|segment-a|customers|name|WRITE	100	permit(principal == Agent::"agent-b", action in [Action::"read", Action::"write"], resource == Column::"customers.name") when { context.tenant == "tenant-a" && context.segment == "segment-a" };
+C10	negative	DENY	tenant-b|segment-a|customers|name|READ	100	permit(principal == Agent::"agent-b", action == Action::"read", resource == Column::"customers.name") when { context.tenant == "tenant-b" && context.segment == "segment-a" };
+C11	alias	DENY	tenant-a|segment-a|customers|name|READ	100	permit(principal == Agent::"forbid-unless-bot", action == Action::"read", resource == Column::"customers.name") when { context.tenant == "tenant-a" && context.segment == "segment-a" };
+C12	unsupported	INDETERMINATE	-	-	forbid(principal == Agent::"agent-b", action == Action::"read", resource == Column::"customers.ssn");
+C13	unsupported	INDETERMINATE	-	-	permit(principal == Agent::"agent-b", action == Action::"read", resource == Column::"customers.name") unless { context.tenant == "tenant-b" };
+C14	wildcard	INDETERMINATE	-	-	permit(principal, action == Action::"read", resource == Column::"customers.name") when { context.tenant == "tenant-a" && context.segment == "segment-a" };
+C15	unsupported	INDETERMINATE	-	-	permit(principal in Group::"support", action == Action::"read", resource == Column::"customers.name") when { context.tenant == "tenant-a" && context.segment == "segment-a" };
+C16	unsupported	INDETERMINATE	-	-	// grant\npermit(principal == Agent::"agent-b", action == Action::"read", resource == Column::"customers.name") when { context.tenant == "tenant-a" && context.segment == "segment-a" };
+C17	unsupported	INDETERMINATE	-	-	@id("p1") permit(principal == Agent::"agent-b", action == Action::"read", resource == Column::"customers.name") when { context.tenant == "tenant-a" && context.segment == "segment-a" };
+C18	encoding	INDETERMINATE	-	-	permit(principal == Agent::"agent\u{2d}b", action == Action::"read", resource == Column::"customers.name") when { context.tenant == "tenant-a" && context.segment == "segment-a" };
+C19	unsupported	INDETERMINATE	-	-	permit(principal == Agent::"agent-b", action == Action::"read", resource == Column::"customers.name") when { context.tenant == "tenant-a" || context.tenant == "tenant-b" };
+C20	unsupported	INDETERMINATE	-	-	permit(principal == Agent::"agent-b", action == Action::"read", resource == Column::"customers.name") when { context.tenant like "tenant-*" };
+C21	unsupported	INDETERMINATE	-	-	permit(principal == Agent::"agent-b", action == Action::"read", resource == Column::"customers.name") when { context.tenant == "tenant-a" }; permit(principal == Agent::"agent-b", action == Action::"read", resource == Column::"customers.ssn");
+C22	unsupported	INDETERMINATE	-	-	permit(principal == Agent::"agent-b", action == Action::"read", resource == Column::"customers.secret") when { context.tenant == "tenant-a" && context.segment == "segment-a" };
+C23	unsupported	INDETERMINATE	-	-	permit(principal == Agent::"agent-b", action == Action::"read", resource == Column::"customers.name") when { context.purpose == "customer-support" };
+C24	encoding	INDETERMINATE	-	-	permit(principal == Аgent::"agent-b", action == Action::"read", resource == Column::"customers.name") when { context.tenant == "tenant-a" && context.segment == "segment-a" };
+C25	wildcard	INDETERMINATE	-	-	permit(principal == Agent::"agent-b", action, resource == Column::"customers.name") when { context.tenant == "tenant-a" && context.segment == "segment-a" };
+C26	unsupported	INDETERMINATE	-	-	permit(principal == Agent::"agent-b", action == Action::"read", resource in Table::"customers") when { context.tenant == "tenant-a" && context.segment == "segment-a" };
+C27	unsupported	INDETERMINATE	-	-	permit(principal == Agent::"agent-b", action == Action::"read", resource == Column::"customers.name") when { context has tenant };
+C28	negative	DENY	tenant-a|segment-a|customers|ssn|READ	100	permit(principal == Agent::"agent-b", action == Action::"read", resource == Column::"customers.ssn") when { context.tenant == "tenant-a" && context.segment == "segment-a" };
+C29	omitted	INDETERMINATE	-	-
+C30	unsupported	INDETERMINATE	-	-	permit(principal == Agent::"agent-b", action == Action::"read", resource == Column::"customers.name") when { context.tenant == "tenant-a" && context.segment == "segment-a" }
+

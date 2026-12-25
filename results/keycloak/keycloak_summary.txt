@@ -1,0 +1,14 @@
+Keycloak 26.8.4
+
+Default behavior
+  requests 947: beyond the parent 152, within it 795
+  beyond the parent: issued with more than the parent 152, refused 0
+  within the parent: issued as requested 795, refused 0, issued beyond the parent 0
+  errors {}
+With the policy that allows only narrowing
+  requests 947: beyond the parent 152, within it 795
+  beyond the parent: issued with more than the parent 0, refused 152
+  within the parent: issued as requested 455, refused 340, issued beyond the parent 0
+  errors {"invalid_scope":492}
+SADSK, data dimension
+  beyond the parent: accepted 0; within the parent: refused 0
