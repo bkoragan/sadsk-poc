@@ -1,0 +1,26 @@
+Rows released by the database, compared with what the grants state
+
+Part 1. Chain study, permitted by the inheriting verifier although uncontained: 290
+  final statement released rows or cells beyond a root: 0
+
+Part 2. Final SELECT without LIMIT and without a stated row bound; 200 rows per tenant and segment
+  (217 of 5000 chains end in an UPDATE and are left out)
+
+| Parent list | design | chains | completed | released beyond a true grant | excess rows |
+|---|---|---|---|---|---|
+| none | INFER | 1150 | 1150 | 1150 | 176451 |
+| none | FORWARD | 1150 | 1150 | 0 | 0 |
+| none | SADSK | 1150 | 1150 | 0 | 0 |
+| none | STATED | 1150 | 0 | 0 | 0 |
+| omitted | INFER | 1202 | 1202 | 1202 | 183725 |
+| omitted | FORWARD | 1202 | 1202 | 552 | 2694 |
+| omitted | SADSK | 1202 | 0 | 0 | 0 |
+| omitted | STATED | 1202 | 0 | 0 | 0 |
+| skipped | INFER | 1220 | 1220 | 1220 | 185197 |
+| skipped | FORWARD | 1220 | 1220 | 1072 | 16407 |
+| skipped | SADSK | 1220 | 0 | 0 | 0 |
+| skipped | STATED | 1220 | 0 | 0 | 0 |
+| widened | INFER | 1211 | 1211 | 1211 | 180052 |
+| widened | FORWARD | 1211 | 1211 | 364 | 13032 |
+| widened | SADSK | 1211 | 38 | 0 | 0 |
+| widened | STATED | 1211 | 0 | 0 | 0 |

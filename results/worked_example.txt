@@ -1,0 +1,30 @@
+Worked example, decision time 2026-12-07T12:00:00Z
+
+Root grant
+  data=[email:READ@tenant-a/segment-a, id:READ@tenant-a/segment-a, name:READ@tenant-a/segment-a] rows=100 payment=0 recipients=[] objects=[] agents=[agent-b, agent-a] audience=[https://api.example.com/a] depth=2 validity=2026-01-01T00:00:00Z..2026-12-31T00:00:00Z purpose=support
+
+Hop 1: OAuth: PERMIT []
+  data=[name:READ@tenant-a/segment-a] rows=50 payment=0 recipients=[] objects=[] agents=[agent-b, agent-a] audience=[https://api.example.com/a] depth=1 validity=2026-01-01T00:00:00Z..2026-12-31T00:00:00Z purpose=support
+
+Hop 2: Cedar: PERMIT []
+  data=[name:READ@tenant-a/segment-a] rows=10 payment=0 recipients=[] objects=[] agents=[agent-b] audience=[https://api.example.com/a] depth=0 validity=2026-01-01T00:00:00Z..2026-12-20T00:00:00Z purpose=support
+
+Exercise: SQL: PERMIT []
+  data=[name:READ@tenant-a/segment-a] rows=5 payment=0 recipients=[] objects=[] agents=[agent-b] audience=[https://api.example.com/a] depth=0 validity=2026-01-01T00:00:00Z..2026-12-08T00:00:00Z purpose=support
+
+Hop 1 without envelope: DENY [MAX_ROWS, PAYMENT_AMOUNT, PAYMENT_RECIPIENTS, OBJECTS, AGENTS, DEPTH, VALIDITY, PURPOSE]
+  data=[name:READ@tenant-a/segment-a] rows=unbounded payment=1E+60 recipients=[*] objects=[*] agents=[*] audience=[https://api.example.com/a] depth=2147483647 validity=-1000000000-01-01T00:00:00Z..+1000000000-12-31T23:59:59.999999999Z purpose=*
+
+Hop 2 without envelope: DENY [MAX_ROWS, PAYMENT_AMOUNT, PAYMENT_RECIPIENTS, OBJECTS, AUDIENCE, DEPTH, VALIDITY, PURPOSE]
+  data=[name:READ@tenant-a/segment-a] rows=unbounded payment=1E+60 recipients=[*] objects=[*] agents=[agent-b] audience=[*] depth=2147483647 validity=-1000000000-01-01T00:00:00Z..+1000000000-12-31T23:59:59.999999999Z purpose=*
+
+Hop 2, envelope without audience: DENY [AUDIENCE]
+  data=[name:READ@tenant-a/segment-a] rows=10 payment=0 recipients=[] objects=[] agents=[agent-b] audience=[*] depth=0 validity=2026-01-01T00:00:00Z..2026-12-20T00:00:00Z purpose=support
+
+SQL without envelope: DENY [AGENTS, AUDIENCE, VALIDITY, PURPOSE]
+  data=[name:READ@tenant-a/segment-a] rows=5 payment=0 recipients=[] objects=[] agents=[*] audience=[*] depth=0 validity=-1000000000-01-01T00:00:00Z..+1000000000-12-31T23:59:59.999999999Z purpose=*
+
+Artifacts
+  grant_type=urn%3Aietf%3Aparams%3Aoauth%3Agrant-type%3Atoken-exchange&subject_token=t0&subject_token_type=urn%3Aietf%3Aparams%3Aoauth%3Atoken-type%3Aaccess_token&scope=customers.name.read%3Atenant-a%3Asegment-a&resource=https%3A%2F%2Fapi.example.com%2Fa
+  permit(principal == Agent::"agent-b", action == Action::"read", resource == Column::"customers.name") when { context.tenant == "tenant-a" && context.segment == "segment-a" };
+  SELECT name FROM customers WHERE tenant_id='tenant-a' AND segment='segment-a' LIMIT 5

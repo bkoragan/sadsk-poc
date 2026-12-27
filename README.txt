@@ -20,6 +20,9 @@ regenerate them:
     ./gradlew chainPolicies && (cd cedar && npm install) && node cedar/evaluate.mjs results
     ./gradlew parentListPolicies && node cedar/evaluate.mjs results/parent_list
 
+    ./gradlew releaseExperiment     rows the database returns when the last row bound is missing
+    ./gradlew workedExample         the example of Section 1.2, all ten dimensions of every step
+
 Optional comparison with Keycloak 26.8.4 on a scratch server (setup in keycloak/evaluate.mjs):
     ./gradlew exchangePairs && node keycloak/evaluate.mjs results
 
@@ -35,5 +38,6 @@ results/v2.0.0/ holds the earlier measurements, made before envelopes existed.
 The signed envelope also names every parent by hash. Nothing is permitted against another list.
 results/row_bound_* holds the variant in which a SELECT without LIMIT uses the envelope's row bound.
 
-Trust premises: the enforcement point applies every bound in the envelope, and the issuer names every
-parent.
+Trust premises: the enforcement point applies every bound in the envelope, the issuer names every
+parent, and the authorization server issues no more than the token request asks for (the OAuth adapter
+reads the request; the gateway of the end-to-end study also compares the scopes of the issued token).

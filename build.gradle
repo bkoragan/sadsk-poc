@@ -122,3 +122,13 @@ tasks.register('coverageExperiment', JavaExec) {
     mainClass = 'sadsk.experiment.CoverageExperiment'
     args file('results').absolutePath
 }
+
+// Rows actually released when the last row bound is missing; and the worked example of the paper.
+['releaseExperiment': 'ReleaseExperiment', 'workedExample': 'WorkedExample'].each { n, c ->
+    tasks.register(n, JavaExec) {
+        group = 'verification'
+        classpath = sourceSets.experiment.runtimeClasspath
+        mainClass = 'sadsk.experiment.' + c
+        args file('results').absolutePath
+    }
+}
